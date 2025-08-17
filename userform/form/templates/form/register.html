@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+    <title>Sign Up</title>
+  </head>
+  <body>
+    <nav>
+        <p>Bookmarks</p>
+        <a href="#">Log-in</a>
+    </nav>
+    <p class='heading'>Please, sign up using the following form:</p>
+    <form method="post">
+      {{ user_form.as_p }} {% csrf_token %}
+      <p><input type="submit" value="Create my account" /></p>
+    </form>
+  </body>
+</html>

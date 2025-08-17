@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+/* styles for the navbar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    background: green;
+    border-bottom: 2px solid rgb(107, 223, 107);
+}
+nav p,a{
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+
+form{
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+}
+
+
+form label{
+    display: block;
+    margin-bottom: 8px;
+    outline: none;
+
+}
+
+.helptext{
+    display: block;
+    font-size: 0.75rem;
+    width: 250px;
+    overflow: break-word;
+    margin-top: 8px;
+}
+
+input{
+    padding: 10px 15px;
+    background: #b0e0e6;
+    border-radius: 6px;
+    border: none;
+}
+
+input[type="submit"]{
+    background: green;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 12px;
+    border: none;
+}
